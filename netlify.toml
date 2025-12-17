@@ -1,0 +1,4 @@
+[[redirects]]
+  from = "/*"
+  to = "/cmrit.html"
+  status = 200
